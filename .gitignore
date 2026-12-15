@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Lab 3-4 additions
+*.sqlite3
+.vscode/
+.idea/
